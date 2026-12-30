@@ -10,6 +10,14 @@ Du känner till appen Signal va? Den krypterar chattar och samtal. Det gör TALK
 
 TALKS-28 finns att ladda ned för Android-OS samt Windows 10/11. Datorversionen är helt kompatibel med mobilversionen; bägge versionerna kan tala med varandra. Vill du spela in ljud i studiokvalitet är sannolikt datorversionen att föredra med tanke på att du där sannolikt har fler USB-portar, bättre utbud av mikrofondrivrutiner och så vidare.
 
+## Kostar det något?
+
+Nä, i princip inte. Programmen är gratis att använda. För att i någon mån kontrollera mängden trafik används licensnycklar. En nyckel är förinlagd i programmet, och med den kan du använda TALKS-28 både på dator och mobil i flera timmar med helt okomprimerat ljud. Men om du använder appen för att sända tv-ljudet från vardagsrummet till sovrummet i full PCM-kvalitet i dagar i sträck så går hela systemet i konkurs.
+
+Du får gärna använda programvaran på just det absurda sättet, men i så fall får du betala för en egen nyckel. En funktion för att specialbeställa nycklar är inbyggd, men tanken är att det här ska fungera gratis för 99,9 % av alla som använder programmet. Datagränsen, som alltså är kostnadsfri, nollställs en gång i veckan.
+
+Kan du anföra särskilt behjärtansvärda skäl, som att du är jobbar i en krigszon och behöver kunna prata om hemligheter för din egen eller andras säkerhet, ja, då löser vi det utan kostnad.
+
 ## Funktioner
 
 - Ring med TALKS-nummer, engångskod, QR-kod eller IP-adress
